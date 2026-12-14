@@ -62,7 +62,6 @@ def run_priority(email: Email, lm: LMCallable) -> dict:
     * Live: at least 85% agreement with tests/fixtures/priority_gold.json.
     """
     from cs329z_hw1.pipelines.priority_marker import get_priority_marker
-    
     return get_priority_marker(email, lm)
 
 
@@ -81,7 +80,8 @@ def run_daily_digest(emails: list[Email], lm: LMCallable) -> str:
       site that email is about; it contains no term listed for the gold
       ignore emails.
     """
-    raise NotImplementedError
+    from cs329z_hw1.pipelines.daily_digest import get_daily_digest
+    return get_daily_digest(emails, lm)
 
 
 def run_bm25_build(docs: list[str]) -> Any:
