@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from itertools import repeat
 
 
-PROMPT_PATH = Path(__file__).parent / "daily_digest_prompt.md"
+PROMPT_PATH = Path(__file__).parent / "prompt" / "daily_digest_prompt.md"
 
 def get_daily_digest(emails: list[Email], lm: LMCallable) -> str:
     """

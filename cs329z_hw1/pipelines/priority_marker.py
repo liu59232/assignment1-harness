@@ -3,7 +3,7 @@ from pathlib import Path
 from cs329z_hw1.types import Email, LMCallable
 
 VALID_CATEGORIES = {"urgent", "normal", "ignore"}
-PROMPT_PATH = Path(__file__).parent / "priority_prompt.md"
+PROMPT_PATH = Path(__file__).parent / "prompt" / "priority_prompt.md"
 
 def get_priority_marker(email: Email, lm: LMCallable) -> dict:
     """
